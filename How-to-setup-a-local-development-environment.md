@@ -1,6 +1,6 @@
 ## Requirements
 The Dealbook requires: 
-* ruby 1.9.3
+* Ruby 1.9.3
 * Rails 3.2.3
 * PostgreSQL
 
