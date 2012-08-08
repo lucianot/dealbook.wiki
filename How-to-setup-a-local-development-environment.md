@@ -15,4 +15,5 @@ The Dealbook requires:
 * Install PG `brew install postgresql`
 4. Create the database 'rake db:create && rake db:migrate'
 5. Run the seeds file to populate the initial database 'rake db:seed'
-6. Start the server and voilà!
+6. Run the tests 'bundle exec rspec spec'
+7. Start the server and voilà!
