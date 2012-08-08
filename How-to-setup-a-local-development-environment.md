@@ -6,7 +6,7 @@ The Dealbook requires:
 
 ## Instalation
 1. Clone the app repository: 
-`git clone https://github.com/BlocBeta/dealbook.git`
+`git clone https://github.com/lucianot/dealbook.git`
 2. Install all app dependencies:
 `bundle install`
 3. Installing PostgreSQL (using homebrew)
