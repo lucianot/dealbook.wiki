@@ -1,12 +1,14 @@
 # Frequently Asked Questions
-    
-Make sure you read the [README page](https://github.com/lucianot/dealbook#welcome-to-dealbook) first. Most of the relevant informations is already there.
+
+***
+
+Make sure you read the [README page](https://github.com/lucianot/dealbook#welcome-to-dealbook) first. Most of the relevant information is already there.
 
 **How can I add or edit companies/investors/deals?**
 
-Simply create an account and start adding information! If you want to insert a new company, for example, simply click on the Companies link on the navigation bar and then on the New Company button. If you want to edit an existing company, go to the selected company page and click on the Edit button.
+Simply create an account and start adding information! If you want to insert a new company, for example, click on the Companies link on the navigation bar and then on the New Company button. If you want to edit an existing company, go to the selected company page and click on the Edit button.
 
-Please keep in mind the contribution guidelines of inserting only public information from reliable sources. Information that is not considered reliable or relevant will be removed without notice by the moderators.
+Please only add public information from reliable sources. Information that is not considered reliable or relevant will be removed without notice by the moderators.
 
 **The information for company/investor X is incorrect. Can you fix it?**
 
