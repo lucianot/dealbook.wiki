@@ -2,7 +2,7 @@
 
 ***
 
-Make sure you read the [README page](https://github.com/lucianot/dealbook#welcome-to-dealbook) first. Most of the relevant information is already there.
+Make sure you read the [Welcome page](https://github.com/lucianot/dealbook#welcome-to-dealbook) first. Most of the relevant information is already there.
 
 **How can I add or edit companies/investors/deals?**
 
