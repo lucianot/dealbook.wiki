@@ -6,13 +6,13 @@ Make sure you read the [Welcome page](https://github.com/lucianot/dealbook#welco
 
 **How can I add or edit companies/investors/deals?**
 
-Simply create an account and start adding information! If you want to insert a new company, for example, click on the Companies link on the navigation bar and then on the New Company button. If you want to edit an existing company, go to the selected company page and click on the Edit button.
+> Simply create an account and start adding information! If you want to insert a new company, for example, click on the Companies link on the navigation bar and then on the New Company button. If you want to edit an existing company, go to the selected company page and click on the Edit button.
 
-Please only add public information from reliable sources. Information that is not considered reliable or relevant will be removed without notice by the moderators.
+> Please only add public information from reliable sources. Information that is not considered reliable or relevant will be removed without notice by the moderators.
 
 **The information for company/investor X is incorrect. Can you fix it?**
 
-You can do it yourself. Simply log in and click on the Edit button. (See above.)
+> You can do it yourself. Simply log in and click on the Edit button. (See above.)
 
 **Can I add a company that has not yet raised funds?**
 
