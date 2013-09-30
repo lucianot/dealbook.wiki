@@ -28,7 +28,7 @@ Adding new locations and markets is currently limited to moderators only. If you
 
 By default, every deal is unverified when inserted. The moderators will then read the listed source and check if the information provided matches with the source. Only then will the mod signal the deal as verified. If there is a changed in the information provided in a verified deal, it will once again become unverified until a mod re-checks the source.
 
-Please note that just because the deal is marked as unverified does not mean that the information is incorrect. You can always check the original source for make sure.
+Please note that just because the deal is marked as unverified does not mean that the information is incorrect. You can always check the original source to make sure.
 
 **What are valid sources to make a given deal verified?**
 
