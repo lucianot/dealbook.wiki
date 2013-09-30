@@ -47,6 +47,7 @@ Advanced search is already in the feature wishlist. (You can check the full list
 **I'd really enjoy feature X. Can you implement this?**
 
 If you want a particular feature implemented, you can:
+
 1. Make a suggestion on the Feedback tab (right side of the screen) and hope that other users vote on it to make it a high priority or
 2. If you are a developer, implement the feature yourself and submit a pull request through Github.
 
