@@ -6,3 +6,5 @@ We have yet to develop a proper API for the Dealbook data (help anyone?). Howeve
 * [dealbook.co/dealings.json](dealbook.co/dealings.json)
 
 The `dealings` table matches investors and deals. Note that investors may be of the Investor type (VCs, angels) or Company type (acquisitions, corporate investments).
+
+Note: the JSON implementation is in alpha stage and currently untested. Use at your own risk.
