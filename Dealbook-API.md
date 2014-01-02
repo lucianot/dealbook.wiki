@@ -1,6 +1,6 @@
 We have yet to develop a proper API for the Dealbook data (help anyone?). However, the following requests can be made in JSON format:
 
-* dealbook.co/companies.json
+* [dealbook.co/companies.json]
 * dealbook.co/investors.json
 * dealbook.co/deals.json
 * dealbook.co/dealings.json
